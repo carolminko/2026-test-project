@@ -1,1 +1,2 @@
 Hello! Grandma is learning GitHub.
+Today I learnt about commits.
