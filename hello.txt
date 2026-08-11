@@ -1,2 +1,3 @@
 Hello! Grandma is learning GitHub.
 Today I learnt about commits.
+I am now experimenting with branches.
